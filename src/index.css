@@ -1,0 +1,32 @@
+/* File: src/index.css */
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  /* Ép màu nền sáng và chữ đen, tắt Dark Mode mặc định của Vite */
+  color-scheme: light;
+  color: #213547;
+  background-color: #f4f7f6; 
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  width: 100%;
+  display: block; /* SỬA LỖI LỆCH: Mặc định Vite để flex, phải đổi về block */
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: left; /* Reset căn lề */
+}
